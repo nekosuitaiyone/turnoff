@@ -109,7 +109,7 @@ input::-webkit-inner-spin-button{appearance:none}
     <div class="row" id="wpre"></div>
     <div id="warns"></div>
     <p class="note" id="bad" hidden>Warnings outlined in red are skipped. They must be shorter than the talk and longer than 0 sec.</p>
-    <p class="note">The screen turns yellow at the first warning and flashes at each one. The first bell rings once, the next twice, and so on.</p>
+    <p class="note">The screen turns yellow at the first warning and flashes at each one. The bell rings once at a warning, twice when the talk is over and three times when Q&amp;A is over.</p>
     <div class="row"><button type="button" id="test">Test bell</button></div>
     <p class="note">Keyboard: Space to start or stop, Q for Q&amp;A, R to reset when stopped, F for full screen</p>
     <button id="done">Done</button>
@@ -122,7 +122,7 @@ const $=i=>document.getElementById(i), KEY='talk-timer-v1', PRE=[3,5,10,12,15,20
 // t: talk length (s), qa: Q&A length (s, 0 = none), sync: Q&A ends at t+qa whenever it began, auto: go to Q&A by itself
 // w: warnings {s: seconds before the talk ends, b: bell}, eb: bell when the talk is over, qb: bell when Q&A is over
 // at: start time (ms), acc: ms counted before the last stop, p: ms elapsed when Q&A began, null during the talk
-let S={t:720,qa:180,sync:true,auto:false,w:[{s:300,b:false},{s:60,b:false}],eb:false,qb:false,at:0,acc:0,p:null}, prev=null, last='', lastTicks='', ctx, lock;
+let S={t:720,qa:180,sync:true,auto:false,w:[{s:180,b:false}],eb:false,qb:false,at:0,acc:0,p:null}, prev=null, last='', lastTicks='', ctx, lock;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const elapsed=()=>S.acc+(S.at?Math.max(0,Date.now()-S.at):0);
 const end=()=>S.p===null?S.t:S.sync?S.t+S.qa:S.p/1000+S.qa; // seconds from the start at which the current part ends
@@ -161,8 +161,8 @@ function star(e,left,w){
 function draw(){
   const e=elapsed(), left=end()*1000-e, w=warns(), run=!!S.at, q=S.p!==null;
   if(run&&prev!==null&&prev-left<3000){
-    const bells=[...w,{s:0,b:S.eb}], c=q?[{s:0,b:S.qb}]:bells, n=c.findIndex(x=>prev>x.s*1000&&left<=x.s*1000);
-    if(n>=0)alarm(c[n].b?c.slice(0,n+1).filter(x=>x.b).length+(q?bells.filter(x=>x.b).length:0):0);
+    const c=q?[{s:0,b:S.qb}]:[...w,{s:0,b:S.eb}], n=c.findIndex(x=>prev>x.s*1000&&left<=x.s*1000);
+    if(n>=0)alarm(!c[n].b?0:q?3:c[n].s?1:2); // rings: warning 1, talk over 2, Q&A over 3
   }
   prev=run?left:null;
   if(!q&&S.qa&&S.auto&&e&&left<=0){S.p=S.t*1000;prev=null;save();return draw()}

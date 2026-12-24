@@ -44,10 +44,10 @@ Turn the setting off to give the Q&A its full length every time.
 | Q&A length | Off, 2, 3, 5 or 10 min, or any minutes and seconds | 3 min |
 | Keep to the schedule | On or off | On |
 | Start Q&A automatically | On or off. When off, the timer counts overtime until you press **Start Q&A** | Off |
-| Warnings | 1, 3 or 5 min before the talk ends, or custom times. Up to 6 | 5 min and 1 min |
+| Warnings | 1, 3 or 5 min before the talk ends, or custom times. Up to 6 | 3 min |
 | Bell | On or off for each warning, for the end of the talk and for the end of the Q&A | Off |
 
-The first bell rings once, the next one twice, and so on. Bells that are off are not counted. For the usual one, two and three rings, turn on the bell for one warning, the end of the talk and the end of the Q&A.
+The bell rings once at each warning, twice when the talk is over and three times when the Q&A is over.
 
 ## Keyboard
 
