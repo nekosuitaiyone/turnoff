@@ -2,20 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Talk timer</title>
-<meta name="claude:search" content="Countdown timer for conference talks. Set the talk length and warnings, then tap the screen or press Space to start and stop. The whole screen is green, turns yellow at the first warning and red when time is up, then counts the overtime like a stopwatch. Each warning can ring a bell. Presentation timer, speaker countdown.">
-<meta name="theme-color" content="#35d86b">
+<title>Turnoff</title>
+<meta name="claude:search" content="Conference talk timer with Q&amp;A time. The progress bar is the life of a Sun-like star: main sequence during the talk, swelling to a red giant after the first warning, a planetary nebula during questions and a white dwarf at the end. The whole screen goes green, yellow, red, then blue for Q&amp;A, and it counts overtime. Tap or press Space to start and stop. Presentation timer, speaker countdown.">
+<meta name="theme-color" id="tc" content="#35d86b">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Talk timer">
+<meta name="apple-mobile-web-app-title" content="Turnoff">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700&display=swap">
 <style>
 /* Digits only, from Barlow Condensed 600 (SIL OFL), embedded so the time looks the same offline */
 @font-face{font-family:Digits;font-weight:600;src:url(data:font/woff2;base64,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)}
 /* The background carries the state, so one palette is used in every theme */
-:root{color-scheme:light;--ink:#0a0b0a;--go:#35d86b;--warn:#ffd21f;--over:#ff5b4b;--bg:var(--go);--key:#0002}
-:root[data-s=warn]{--bg:var(--warn)}:root[data-s=over]{--bg:var(--over)}
+:root{color-scheme:light;--ink:#0a0b0a;--go:#35d86b;--warn:#ffd21f;--over:#ff5b4b;--qa:#6fc6ff;--bg:var(--go);--key:#0002}
+:root[data-s=warn]{--bg:var(--warn)}:root[data-s=over]{--bg:var(--over)}:root[data-s=qa]{--bg:var(--qa)}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Barlow,system-ui,sans-serif;overflow:hidden;transition:background .3s}
@@ -42,24 +42,32 @@ h1{font-size:16px;font-weight:500;margin:0}
 #time .p{width:.4em}#time .k{width:.25em;transform:translateY(-.04em)}
 #time small{font:700 .13em/1 Barlow,system-ui,sans-serif;width:1.8em;align-self:flex-end;text-align:center;padding-bottom:.45em}
 #time.two div+div{margin-top:.06em}
-#bar{height:10px;border-radius:5px;background:var(--key);position:relative}
-#fill{height:100%;border-radius:5px;background:var(--ink);width:0}
-#bar i{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1.5px;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+/* Progress bar: the life of a Sun-like star */
+#life{position:relative;height:52px;margin:0 26px;flex:none}
+#life>*{position:absolute;top:50%}
+#seg,#qseg,#fill{height:8px;margin-top:-4px;left:0}
+#seg{background:#0003;border-radius:4px 0 0 4px}#qseg{border:2px solid #0006;border-left:0;border-radius:0 4px 4px 0}
+#fill{background:var(--ink);border-radius:4px}
+#ticks{left:0;right:0}
+#ticks i{position:absolute;top:-9px;height:18px;width:3px;margin-left:-1.5px;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}
+#ticks .end{top:-16px;height:32px}
+#star{border-radius:50%;background:var(--ink);transform:translate(-50%,-50%)}
 #info{display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;font-size:16px;line-height:1.35}
-#keys{display:flex;gap:10px}
-#go{flex:1;background:var(--ink);color:#fff;font-weight:700;font-size:20px;min-height:60px}
-#go:hover{background:#2b2d2a}#keys button{min-height:60px}
-@media(max-width:480px){#keys{flex-wrap:wrap}#go{flex:1 0 100%;order:-1;min-height:72px}#keys button:not(#go){flex:1;min-height:50px;padding:0 6px}}
-@media(max-height:480px){#info,h1{display:none}#top{justify-content:center}#keys button,#go{min-height:46px}#go{font-size:18px}}
+#keys,#main{display:flex;gap:10px}#main{flex:1}
+#keys button{min-height:60px}
+#go{flex:1;background:var(--ink);color:#fff;font-weight:700;font-size:20px}#go:hover{background:#2b2d2a}
+#qa.now{background:#fff;font-weight:700}
+@media(max-width:560px){#keys{flex-wrap:wrap}#main{flex:1 0 100%;order:-1}#main button{min-height:72px;flex:1}#keys>button{flex:1;min-height:50px;padding:0 6px}}
+@media(max-height:480px){#info,h1{display:none}#top{justify-content:center}#life{height:48px}#keys button{min-height:46px}#go{font-size:18px}}
 </style>
 <main id="app">
-  <div id="top"><h1>Talk timer</h1><div id="status" aria-live="polite">Ready</div></div>
+  <div id="top"><h1>Turnoff</h1><div id="status" aria-live="polite">Ready</div></div>
   <div id="stage"><div id="time" role="timer"></div></div>
-  <div id="bar"><div id="fill"></div><span id="ticks"></span></div>
-  <div id="info"><span id="plan"></span><span id="hint">Tap the time to start or stop</span></div>
+  <div id="life" aria-hidden="true"><div id="seg"></div><div id="qseg"></div><div id="fill"></div><div id="ticks"></div><div id="star"></div></div>
+  <div id="info"><span id="plan"></span><span id="hint">Tap the time to start or stop</span><span id="lock" hidden>Turn off auto-lock to keep the screen on</span></div>
   <div id="keys">
     <button id="reset">Reset</button>
-    <button id="go">Start</button>
+    <div id="main"><button id="go">Start</button><button id="qa">Start Q&amp;A</button></div>
     <button id="open">Settings</button>
     <button id="full" hidden>Full screen</button>
   </div>
@@ -77,13 +85,14 @@ input[type=number]{width:62px;height:48px;border:2px solid #7b7f78;border-radius
 input::-webkit-inner-spin-button{appearance:none}
 #warns{border-bottom:1px solid #0002}
 .item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 0;border-top:1px solid #0002}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:44px;cursor:pointer}.opt small{display:block;font-size:15px;color:#4c504a;line-height:1.35}
 .item .row:last-child{margin-left:auto;gap:14px}
 .note{color:#4c504a;font-size:15px;margin:0}
 .bad input[type=number]{border-color:#c81e10}
 .sw{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
-.sw input{appearance:none;width:52px;height:30px;margin:0;border-radius:15px;background:#8b8f88;position:relative;cursor:pointer;flex:none;transition:background .15s}
-.sw input::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}
-.sw input:checked{background:#12833c}.sw input:checked::after{transform:translateX(22px)}
+.tg{appearance:none;width:52px;height:30px;margin:0;border-radius:15px;background:#8b8f88;position:relative;cursor:pointer;flex:none;transition:background .15s}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}
+.tg:checked{background:#12833c}.tg:checked::after{transform:translateX(22px)}
 #done{background:var(--ink);color:#fff;font-weight:700;position:sticky;bottom:12px}#done:hover{background:#2b2d2a}
 </style>
 <dialog id="dlg" aria-label="Settings">
@@ -91,24 +100,32 @@ input::-webkit-inner-spin-button{appearance:none}
     <h2>Talk length</h2>
     <div class="row" id="presets"></div>
     <div class="row"><input id="tm" type="number" inputmode="numeric" min="0" max="999" aria-label="Talk length, minutes">min<input id="ts" type="number" inputmode="numeric" min="0" max="59" aria-label="Talk length, seconds">sec</div>
-    <h2>Warnings before the end</h2>
+    <h2>Q&amp;A length</h2>
+    <div class="row" id="qpre"></div>
+    <div class="row"><input id="qm" type="number" inputmode="numeric" min="0" max="999" aria-label="Q&amp;A length, minutes">min<input id="qs" type="number" inputmode="numeric" min="0" max="59" aria-label="Q&amp;A length, seconds">sec</div>
+    <label class="opt"><span>Keep to the schedule<small>The session ends on time. A talk that runs over uses up Q&amp;A time.</small></span><input class="tg" id="sync" type="checkbox" role="switch"></label>
+    <label class="opt"><span>Start Q&amp;A automatically<small>When off, the timer counts overtime until you press Start Q&amp;A.</small></span><input class="tg" id="auto" type="checkbox" role="switch"></label>
+    <h2>Warnings before the talk ends</h2>
     <div class="row" id="wpre"></div>
     <div id="warns"></div>
     <p class="note" id="bad" hidden>Warnings outlined in red are skipped. They must be shorter than the talk and longer than 0 sec.</p>
     <p class="note">The screen turns yellow at the first warning and flashes at each one. The first bell rings once, the next twice, and so on.</p>
     <div class="row"><button type="button" id="test">Test bell</button></div>
-    <p class="note">Keyboard: Space to start or stop, R to reset when stopped, F for full screen</p>
+    <p class="note">Keyboard: Space to start or stop, Q for Q&amp;A, R to reset when stopped, F for full screen</p>
     <button id="done">Done</button>
   </form>
 </dialog>
 
 <script>
 {
-const $=i=>document.getElementById(i), KEY='talk-timer-v1', PRE=[3,5,10,12,15,20,30,45,60], WPRE=[1,3,5], MAXW=6;
-// t: talk length (s), w: warnings {s: seconds before the end, b: bell}, eb: bell at time up, at: start time (ms), acc: ms counted before the last stop
-let S={t:900,w:[{s:300,b:false},{s:60,b:false}],eb:false,at:0,acc:0}, prev=null, last='', ctx, lock;
+const $=i=>document.getElementById(i), KEY='talk-timer-v1', PRE=[3,5,10,12,15,20,30,45,60], WPRE=[1,3,5], QPRE=[0,2,3,5,10], MAXW=6;
+// t: talk length (s), qa: Q&A length (s, 0 = none), sync: Q&A ends at t+qa whenever it began, auto: go to Q&A by itself
+// w: warnings {s: seconds before the talk ends, b: bell}, eb: bell when the talk is over, qb: bell when Q&A is over
+// at: start time (ms), acc: ms counted before the last stop, p: ms elapsed when Q&A began, null during the talk
+let S={t:720,qa:180,sync:true,auto:false,w:[{s:300,b:false},{s:60,b:false}],eb:false,qb:false,at:0,acc:0,p:null}, prev=null, last='', lastTicks='', ctx, lock;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const elapsed=()=>S.acc+(S.at?Math.max(0,Date.now()-S.at):0);
+const end=()=>S.p===null?S.t:S.sync?S.t+S.qa:S.p/1000+S.qa; // seconds from the start at which the current part ends
 const ok=x=>x.s>0&&x.s<S.t;
 const warns=()=>{const m=new Map();for(const x of S.w)if(ok(x))m.set(x.s,m.get(x.s)||x.b);return [...m].map(([s,b])=>({s,b})).sort((a,b)=>b.s-a.s)};
 const say=s=>(s>=60?Math.floor(s/60)+' min':'')+(s>=60&&s%60?' ':'')+(s%60||s<60?s%60+' sec':'');
@@ -127,39 +144,61 @@ function digits(left){
   $('time').innerHTML=stack?`<div>${p}${b(m)}<small>min</small></div><div>${over?'<b class="p"></b>':''}${b(c)}<small>sec</small></div>`:`<div>${p}${b(m)}<b class="k">:</b>${b(c)}</div>`;
   $('time').setAttribute('aria-label',say(s)+(over?' over':' left'));
 }
+// The star: main sequence until the first warning (the turnoff), then it swells until the talk is over
+function star(e,left,w){
+  const q=S.p!==null, total=q?Math.max(end(),S.p/1000):S.t+S.qa, cut=(q?S.p/1000:S.t)/total*100, pos=Math.min(100,e/total/10)+'%';
+  const f=left<=0?1:w.length?Math.max(0,1-left/w[0].s/1000):0, u=q?Math.min(1,(e-S.p)/Math.max(1,end()*1000-S.p)):0;
+  let name='main sequence', r=7+15*f, sh='0 0 0 3px var(--bg)';
+  if(q&&left<=0){name='white dwarf';r=5}
+  else if(q){name='planetary nebula';r=5;const g=5+12*u,b=5-3*u;sh=`0 0 0 ${g}px var(--bg),0 0 0 ${g+b}px var(--ink)`}
+  else if(f>0)name=f<.35?'subgiant':'red giant';
+  $('star').style.cssText=`left:${pos};width:${2*r}px;height:${2*r}px;box-shadow:${sh}`;
+  $('fill').style.width=pos; $('seg').style.width=cut+'%'; $('qseg').style.cssText=`left:${cut}%;width:${100-cut}%`; $('qseg').hidden=!S.qa;
+  const t=(q?'':w.map(x=>`<i style="left:${(S.t-x.s)/total*100}%"></i>`).join(''))+(S.qa?`<i class="end" style="left:${cut}%"></i>`:'');
+  if(t!==lastTicks)$('ticks').innerHTML=lastTicks=t;
+  return name;
+}
 function draw(){
-  const e=elapsed(), left=S.t*1000-e, w=warns(), run=!!S.at;
-  const st=left<=0?'over':w.length&&left<=w[0].s*1000?'warn':'go';
-  document.documentElement.dataset.s=st;
-  digits(left);
-  const txt=!run&&!e?'Ready':(run?'':'Stopped, ')+({go:'Time left',warn:'Warning, time left',over:'Time is up, overtime'})[st];
-  if($('status').textContent!==txt)$('status').textContent=txt;
-  $('fill').style.width=Math.min(100,e/S.t/10)+'%';
-  $('go').textContent=run?'Stop':e?'Resume':'Start';
-  $('reset').disabled=run||!e;
+  const e=elapsed(), left=end()*1000-e, w=warns(), run=!!S.at, q=S.p!==null;
   if(run&&prev!==null&&prev-left<3000){
-    const c=[...w,{s:0,b:S.eb}], n=c.findIndex(x=>prev>x.s*1000&&left<=x.s*1000);
-    if(n>=0)alarm(c[n].b?c.slice(0,n+1).filter(x=>x.b).length:0);
+    const bells=[...w,{s:0,b:S.eb}], c=q?[{s:0,b:S.qb}]:bells, n=c.findIndex(x=>prev>x.s*1000&&left<=x.s*1000);
+    if(n>=0)alarm(c[n].b?c.slice(0,n+1).filter(x=>x.b).length+(q?bells.filter(x=>x.b).length:0):0);
   }
   prev=run?left:null;
+  if(!q&&S.qa&&S.auto&&e&&left<=0){S.p=S.t*1000;prev=null;save();return draw()}
+  const st=left<=0?'over':q?'qa':w.length&&left<=w[0].s*1000?'warn':'go', root=document.documentElement;
+  if(root.dataset.s!==st){root.dataset.s=st;$('tc').content=getComputedStyle(root).getPropertyValue('--'+st).trim()}
+  digits(left);
+  const txt=!run&&!e?'Ready':(run?'':'Stopped, ')+({go:'Time left',warn:'Warning, time left',qa:'Q&A, time left',over:q?'Q&A is over, overtime':'Time is up, overtime'})[st];
+  if($('status').textContent!==txt)$('status').textContent=txt;
+  const name=star(e,left,w), hint=e?'Your star: '+name:'Tap the time to start or stop';
+  if($('hint').textContent!==hint)$('hint').textContent=hint;
+  $('go').textContent=run?'Stop':e?'Resume':'Start';
+  $('reset').disabled=run||!e;
+  // while a talk runs over, the button shows how much Q&A time is still left
+  const rest=Math.max(0,Math.ceil(S.t+S.qa-e/1000));
+  $('qa').hidden=!S.qa; $('qa').disabled=!e||(q&&S.auto&&e>=S.t*1000);
+  $('qa').className=!q&&left<=0?'now':'';
+  $('qa').textContent=q?'Back to talk':'Start Q&A'+(left<=0&&S.sync?` (${Math.floor(rest/60)}:${String(rest%60).padStart(2,'0')})`:'');
 }
 function plan(){
   const w=warns();
-  $('plan').textContent=`${say(S.t)} talk, ${w.length?'warnings at '+w.map(x=>say(x.s)).join(', '):'no warnings'}`;
-  $('ticks').innerHTML=w.map(x=>`<i style="left:${100-x.s/S.t*100}%"></i>`).join('');
+  $('plan').textContent=`${say(S.t)} talk, ${S.qa?say(S.qa)+' Q&A':'no Q&A'}, ${w.length?'warnings at '+w.map(x=>say(x.s)).join(', '):'no warnings'}`;
   $('wpre').innerHTML=WPRE.map(m=>{const on=S.w.some(x=>x.s===m*60);return `<button type="button" data-w="${m}" aria-pressed="${on}"${!on&&S.w.length>=MAXW?' disabled':''}>${m} min</button>`}).join('')+`<button type="button" id="add"${S.w.length>=MAXW?' disabled':''}>Add custom</button>`;
   $('presets').innerHTML=PRE.map(m=>`<button type="button" data-m="${m}" aria-pressed="${S.t===m*60}">${m} min</button>`).join('');
+  $('qpre').innerHTML=QPRE.map(m=>`<button type="button" data-q="${m}" aria-pressed="${S.qa===m*60}">${m?m+' min':'Off'}</button>`).join('');
   let bad=false;
   document.querySelectorAll('#warns [data-i]').forEach((r,i)=>{const b=!ok(S.w[i]);r.classList.toggle('bad',b);bad||=b});
   $('bad').hidden=!bad;
   save(); draw();
 }
-const sw=(id,on,name)=>`<label class="sw">Bell<input id="${id}" type="checkbox" role="switch" aria-label="Bell, ${name}"${on?' checked':''}></label>`;
+const sw=(id,on,name)=>`<label class="sw">Bell<input class="tg" id="${id}" type="checkbox" role="switch" aria-label="Bell, ${name}"${on?' checked':''}></label>`;
 function rows(){
   $('warns').innerHTML=S.w.map((x,i)=>`<div class="item" data-i="${i}"><div class="row"><input id="wm${i}" type="number" inputmode="numeric" min="0" max="999" value="${Math.floor(x.s/60)}" aria-label="Warning ${i+1}, minutes">min<input id="ws${i}" type="number" inputmode="numeric" min="0" max="59" value="${x.s%60}" aria-label="Warning ${i+1}, seconds">sec</div><div class="row">${sw('wb'+i,x.b,'warning '+(i+1))}<button type="button" data-del="${i}" aria-label="Remove warning ${i+1}">Remove</button></div></div>`).join('')
-    +`<div class="item"><strong>Time is up</strong><div class="row">${sw('eb',S.eb,'time is up')}</div></div>`;
+    +`<div class="item"><strong>Talk is over</strong><div class="row">${sw('eb',S.eb,'talk is over')}</div></div>`
+    +(S.qa?`<div class="item"><strong>Q&amp;A is over</strong><div class="row">${sw('qb',S.qb,'Q&amp;A is over')}</div></div>`:'');
 }
-function fields(){$('tm').value=Math.floor(S.t/60);$('ts').value=S.t%60;rows();plan()}
+function fields(){$('tm').value=Math.floor(S.t/60);$('ts').value=S.t%60;$('qm').value=Math.floor(S.qa/60);$('qs').value=S.qa%60;$('sync').checked=S.sync;$('auto').checked=S.auto;rows();plan()}
 const num=(id,max)=>Math.min(max,Math.max(0,Math.floor(+$(id).value)||0));
 
 function audio(){try{ctx||=new (window.AudioContext||window.webkitAudioContext)();ctx.resume()?.catch(()=>{})}catch{}}
@@ -174,18 +213,24 @@ function ring(n){
 function alarm(n){const s=document.body;s.classList.remove('flash');void s.offsetWidth;s.classList.add('flash');if(n)ring(n)}
 async function awake(){
   try{if(S.at&&!lock){lock=await navigator.wakeLock.request('screen');lock.addEventListener('release',()=>lock=null);if(!S.at)lock.release()}}
-  catch{$('hint').textContent='Turn off auto-lock to keep the screen on'}
+  catch{$('lock').hidden=false}
 }
 function toggle(){
   audio();
   if(S.at){S.acc=elapsed();S.at=0;lock?.release()}else{S.at=Date.now();awake()}
   prev=null;save();draw();
 }
-function reset(){if(S.at)return;S.acc=0;save();draw()}
+function reset(){if(S.at)return;S.acc=0;S.p=null;save();draw()}
+function qa(){
+  if($('qa').hidden||$('qa').disabled)return;
+  if(S.p===null){S.p=elapsed();if(!S.at){S.at=Date.now()-1;awake()}}else S.p=null;
+  audio();prev=null;save();draw();
+}
 function full(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{$('full').hidden=true})}
 
 $('stage').onclick=toggle; $('go').onclick=toggle;
 $('reset').onclick=()=>{reset();$('go').focus({preventScroll:true})};
+$('qa').onclick=()=>{qa();$('go').focus({preventScroll:true})};
 $('full').onclick=()=>{full();$('go').focus({preventScroll:true})};
 $('full').hidden=!document.fullscreenEnabled;
 document.addEventListener('fullscreenchange',()=>$('full').textContent=document.fullscreenElement?'Exit full screen':'Full screen');
@@ -194,8 +239,13 @@ $('dlg').addEventListener('close',()=>{fields();$('go').focus({preventScroll:tru
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 $('presets').onclick=e=>{const m=e.target.dataset.m;if(m){S.t=m*60;fields();$('presets').querySelector(`[data-m="${m}"]`).focus()}};
 $('tm').oninput=$('ts').oninput=()=>{S.t=Math.max(1,num('tm',999)*60+num('ts',59));plan()};
+const setQ=v=>{S.qa=v;if(!v)S.p=null;prev=null};
+$('qpre').onclick=e=>{const m=e.target.dataset.q;if(m){setQ(m*60);fields();$('qpre').querySelector(`[data-q="${m}"]`).focus()}};
+$('qm').oninput=$('qs').oninput=()=>{setQ(num('qm',999)*60+num('qs',59));rows();plan()};
+$('sync').onchange=e=>{S.sync=e.target.checked;prev=null;plan()};
+$('auto').onchange=e=>{S.auto=e.target.checked;plan()};
 $('warns').oninput=e=>{
-  if(e.target.id==='eb')S.eb=e.target.checked;
+  if(e.target.id==='eb'||e.target.id==='qb')S[e.target.id]=e.target.checked;
   else{const i=+e.target.closest('[data-i]').dataset.i;S.w[i]={s:num('wm'+i,999)*60+num('ws'+i,59),b:$('wb'+i).checked}}
   if(e.target.type==='checkbox'&&e.target.checked)audio();
   plan();
@@ -216,6 +266,7 @@ $('test').onclick=()=>{audio();ring(1)};
 addEventListener('keydown',e=>{
   if($('dlg').open||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}
+  if(e.key==='q'||e.key==='Q')qa();
   if(e.key==='r'||e.key==='R')reset();
   if((e.key==='f'||e.key==='F')&&document.fullscreenEnabled)full();
 });
@@ -225,8 +276,8 @@ const ro=new ResizeObserver(draw);
 
 function boot(d){
   try{d=d?.t?d:JSON.parse(localStorage.getItem(KEY))}catch{d=null}
-  if(d&&d.t>0&&Array.isArray(d.w))S={t:+d.t,w:d.w.slice(0,MAXW).map(x=>typeof x==='number'?{s:x,b:!!d.bell}:{s:+x.s||0,b:!!x.b}),eb:!!(d.eb??d.bell),at:+d.at||0,acc:+d.acc||0};
-  if(elapsed()>S.t*1000+36e5){S.at=0;S.acc=0} // drop a run left over from long ago
+  if(d&&d.t>0&&Array.isArray(d.w))S={t:+d.t,w:d.w.slice(0,MAXW).map(x=>typeof x==='number'?{s:x,b:!!d.bell}:{s:+x.s||0,b:!!x.b}),eb:!!(d.eb??d.bell),qb:!!d.qb,qa:Math.max(0,+(d.qa??180)||0),sync:d.sync!==false,auto:!!d.auto,at:+d.at||0,acc:+d.acc||0,p:d.qa&&Number.isFinite(d.p)?d.p:null};
+  if(elapsed()>(S.t+S.qa)*1000+36e5){S.at=0;S.acc=0;S.p=null} // drop a run left over from long ago
   fields();ro.observe($('stage'));setInterval(draw,100);awake();
 }
 const hot=window.claude?.hot;
